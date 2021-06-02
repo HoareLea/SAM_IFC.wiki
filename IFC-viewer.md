@@ -1,4 +1,4 @@
-### IFC Viewers Karlsruhe Institute of Technology
+### FZKViewer from Karlsruhe Institute of Technology
 
 ***
 
