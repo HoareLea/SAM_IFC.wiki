@@ -8,4 +8,4 @@
 
 ### currently we experiment with two IFC parsers:   
 - [GeometryGym Parser](https://github.com/GeometryGym/GeometryGymIFC) under [licence](https://github.com/GeometryGym/ClassificationMapping/blob/master/LICENSE)   
-- [xBIM Parser](https://docs.xbim.net) under [licence](https://docs.xbim.net/license/license.html)
+- [xBIM Parser](https://github.com/xBimTeam/XbimEssentials) - [xBIM web](https://docs.xbim.net) under [licence](https://docs.xbim.net/license/license.html)
