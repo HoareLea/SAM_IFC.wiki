@@ -7,5 +7,5 @@
 [IFC at buildingsmart.org](https://www.buildingsmart.org/standards/bsi-standards)  
 
 ### currently we experiment with two IFC parsers:   
-- [GeometryGym Parser](https://github.com/GeometryGym/GeometryGymIFC)
-- [xBIM Parser](https://docs.xbim.net)
+- [GeometryGym Parser](https://github.com/GeometryGym/GeometryGymIFC) under [licence](https://github.com/GeometryGym/ClassificationMapping/blob/master/LICENSE)   
+- [xBIM Parser](https://docs.xbim.net) under [licence](https://docs.xbim.net/license/license.html)
