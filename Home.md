@@ -5,6 +5,6 @@
 To install SAM just download and run [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases), otherwise rebuild it using Visual Studio (VS) [SAM](https://github.com/HoareLea/SAM) and [SAM_IFC](https://github.com/HoareLea/SAM_IFC)
 
 ## Getting Started
-* [About IFC](About-gbXML)  
+* [About IFC](About-IFC)  
 * [Export-Import example](Export-Import)  
 * [IFC Viewer](IFC-viewer)
